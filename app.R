@@ -487,13 +487,15 @@ ui <- page_navbar(
     hr(),
     
     h4("Development Status"),
-    
-    p(
-      "The database exploration, CSV upload and validation, and ",
-      "XGBoost-based epitope prediction functionalities are implemented. ",
-      "The application currently calls the trained model workflow directly. ",
-      "Final R package integration and deployment remain part of the project work."
-    )
+      
+      p(
+        "The database exploration, CSV upload and validation, ",
+        "and XGBoost-based epitope prediction functionalities ",
+        "have been implemented and integrated into the Shiny application. ",
+        "The application is deployed on shinyapps.io and provides ",
+        "an interactive platform for dataset exploration and ",
+        "batch epitope prediction."
+      )
   )
   
 )
