@@ -407,9 +407,12 @@ ui <- page_navbar(
     ),
     
     h4("Dataset Description"),
-    
     p(
-      "The application currently includes three datasets:"
+      "The XGBoost prediction model was trained using the ",
+      "labelled B-cell dataset. The SARS dataset is provided ",
+      "for dataset exploration, while the COVID dataset ",
+      "contains no target labels and can be used for prediction ",
+      "without direct evaluation against known labels."
     ),
     
     tags$ul(
