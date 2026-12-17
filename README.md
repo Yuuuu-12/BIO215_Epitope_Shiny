@@ -153,6 +153,13 @@ The project combines bioinformatics data exploration, interactive web developmen
 
 ## 8. Development Status
 
-The database exploration, data visualization, CSV upload and validation, and XGBoost-based prediction functionalities have been implemented and tested locally.
+The Shiny application has been implemented and deployed on shinyapps.io.
 
-Online deployment and final project documentation are the remaining development tasks.
+The current application includes:
+
+- **Database Exploration:** Interactive browsing, filtering, statistical summaries, and visualisation of the B-cell, SARS, and COVID datasets.
+- **Data Validation:** CSV upload, data preview, missing-value inspection, duplicate checking, and column information.
+- **Epitope Prediction:** Integration of the trained XGBoost model for batch prediction of epitope classes and class probabilities.
+- **Data Export:** Downloading original datasets, filtered datasets, validation reports, and prediction results.
+
+The prediction model was trained using the labelled B-cell dataset. The SARS dataset is available for exploration, while the COVID dataset can be used for prediction but does not contain target labels for direct performance evaluation.
